@@ -1,0 +1,5 @@
+﻿C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Microsoft\VC\v170\Microsoft.CppBuild.targets(517,5): warning MSB8004: каталог Output заканчивается не косой чертой.  Этот экземпляр сборки добавит косую черту, поскольку она необходима для правильного определения каталога Output.
+scnner.obj : error LNK2005: "public: void __cdecl taga::Scanner::CreateText(class std::basic_string<char,struct std::char_traits<char>,class std::allocator<char> > const &)" (?CreateText@Scanner@taga@@QEAAXAEBV?$basic_string@DU?$char_traits@D@std@@V?$allocator@D@2@@std@@@Z) уже определен в parser.obj
+scnner.obj : error LNK2005: "public: void __cdecl taga::Scanner::TextToMessages(void)" (?TextToMessages@Scanner@taga@@QEAAXXZ) уже определен в parser.obj
+main.obj : error LNK2019: ссылка на неразрешенный внешний символ "public: void __cdecl taga::Parser::Parse(void)" (?Parse@Parser@taga@@QEAAXXZ) в функции main.
+.\src\T02TAGA.exe : fatal error LNK1120: неразрешенных внешних элементов: 1
